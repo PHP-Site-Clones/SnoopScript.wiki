@@ -1,6 +1,6 @@
 ## Adding new words
 https://github.com/PHP-Site-Clones/SnoopScript/wiki/New-Words
 ## Changing to Case Sensitive inputs
-Soon
+https://github.com/PHP-Site-Clones/SnoopScript/wiki/Case-Sensitive-Inputs
 ## How do I get a theme
 Soon
